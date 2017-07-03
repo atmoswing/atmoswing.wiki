@@ -75,8 +75,8 @@ Instructions are provided for Windows 32-bit or 64-bit (using Visual Studio 2015
 
 ## Instructions ##
 
-* [wxWidgets](LibwxWidgets)
-* [NetCDF](LibNetCDF)
-* [Proj.4](LibProj4)
-* [Gdal](LibGdal)
-* [cURL](LibcURL)
+* [wxWidgets](Library-wxWidgets)
+* [NetCDF](Library-NetCDF)
+* [Proj.4](Library-Proj4)
+* [Gdal](Library-Gdal)
+* [cURL](Library-cURL)
