@@ -66,7 +66,7 @@ sudo yum groupinstall "Development Tools"
 sudo yum install epel-release
 
 # Install the libraries
-sudo yum install yum install netcdf-devel gdal-devel curl-devel wxGTK3-devel openssl-devel
+sudo yum install yum install netcdf-devel gdal-devel curl-devel wxGTK3-devel openssl-devel jasper-devel
 ```
 
 
