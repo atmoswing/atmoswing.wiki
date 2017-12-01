@@ -76,7 +76,7 @@ sudo yum install yum install netcdf-devel gdal-devel curl-devel wxGTK3-devel
 
 Instructions are provided for Linux 32-bit or 64-bit (using GCC; for Ubuntu, make sure to install build-essential).
 
-The instructions are given here for a local installation of the libraries that we compile from the source code (in the /home/<username>/.local directory). Make these libraries visible, by editing your .bashrc file :
+The instructions are given here for a local installation of the libraries that we compile from the source code (in the /home/<username>/.local directory). Make these libraries visible, by editing your .bashrc file:
 
 
 ```
