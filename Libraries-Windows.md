@@ -3,12 +3,24 @@
 See ci/appveyor/install.ps1 for more details
 
 ## wxWidgets
-Configure and build with Nmake:
+Desktop version:
 
 ```
 cd "build\msw"
 nmake -f makefile.vc BUILD=release MONOLITHIC=0 SHARED=0 USE_OPENGL=0 TARGET_CPU=AMD64
 nmake -f makefile.vc BUILD=debug MONOLITHIC=0 SHARED=0 USE_OPENGL=0 TARGET_CPU=AMD64
+move "include" "<lib-directory>\wxwidgets\include"
+copy "lib\vc_x64_lib\mswu\wx\setup.h" "<lib-directory>\wxwidgets\include\wx\setup.h"
+copy "lib\vc_x64_lib\mswu\wx\msw\rcdefs.h" "<lib-directory>\wxwidgets\include\wx\msw\rcdefs.h"
+move "lib" "<lib-directory>\wxwidgets\lib"
+```
+
+Server version with no display:
+
+```
+cd "build\msw"
+nmake -f makefile.vc BUILD=release MONOLITHIC=0 SHARED=0 USE_OPENGL=0 TARGET_CPU=AMD64 USE_GUI=0
+nmake -f makefile.vc BUILD=debug MONOLITHIC=0 SHARED=0 USE_OPENGL=0 TARGET_CPU=AMD64 USE_GUI=0
 move "include" "<lib-directory>\wxwidgets\include"
 copy "lib\vc_x64_lib\mswu\wx\setup.h" "<lib-directory>\wxwidgets\include\wx\setup.h"
 copy "lib\vc_x64_lib\mswu\wx\msw\rcdefs.h" "<lib-directory>\wxwidgets\include\wx\msw\rcdefs.h"
