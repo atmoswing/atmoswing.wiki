@@ -100,7 +100,7 @@ make check-install
 ```
 
 ## NetCDF
-Configure and build:
+Configure and build (with the flags pointing to the directories where zlib and hdf5 are installed):
 
 ```
 CPPFLAGS=-I/home/<username>/.local/include LDFLAGS=-L/home/<username>/.local/lib ./configure --prefix=/home/<username>/.local --enable-netcdf-4
