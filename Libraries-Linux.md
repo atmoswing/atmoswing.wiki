@@ -10,7 +10,7 @@ sudo apt-get install git
 sudo apt-get install build-essential gnome-devel
 
 # Install the libraries
-sudo apt-get install libnetcdf-dev libgdal-dev libcurl3 libwxgtk3.0 libwxgtk3.0-dev
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libwxgtk3.0 libwxgtk3.0-dev
 ```
 
 ## CentOS, Fedora ##
@@ -24,7 +24,7 @@ sudo yum groupinstall "Development Tools"
 sudo yum install epel-release
 
 # Install the libraries
-sudo yum install netcdf-devel gdal-devel curl-devel wxGTK3-devel openssl-devel jasper-devel
+sudo yum install netcdf-devel proj-devel gdal-devel curl-devel wxGTK3-devel openssl-devel jasper-devel
 ```
 
 # Build yourself 
