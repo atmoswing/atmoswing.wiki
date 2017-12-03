@@ -1,41 +1,19 @@
-AtmoSwing requires multiple libraries. We give instructions here for a quick start or a full compilation of the required libraries.
+AtmoSwing requires the following libraries:
+
+* zlib: http://www.zlib.net/
+* NetCDF (>=4.0.0): http://www.unidata.ucar.edu/software/netcdf/
+
+
+The instructions are provided for:
+
+* [Windows](Libraries-Windows)
+* Linux
+
 
 
 # Quick start #
 
 We provide here some instructions to quickly deploy a development environment with the needed libraries. 
-
-
-## Windows ##
-
-### MSYS2 ###
-
-Get and install MSYS2 64bit (http://msys2.github.io/)
-
-Start msys2.exe
-
-```
-pacman -Sy pacman
-pacman -Syu
-pacman -Su
-```
-
-Start mingw64.exe (not msys2 !)
-
-```
-pacman -S mingw-w64-x86_64-toolchain
-pacman -S mingw-w64-x86_64-cmake
-pacman -S make
-pacman -S mingw-w64-x86_64-proj
-pacman -S mingw-w64-x86_64-netcdf
-pacman -S mingw-w64-x86_64-gdal
-pacman -S mingw-w64-x86_64-curl
-pacman -S mingw-w64-x86_64-wxWidgets
-
-```
-
-Add to system path: C:\msys64\usr\bin
-
 
 ## Ubuntu ##
 
