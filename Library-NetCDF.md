@@ -1,32 +1,6 @@
 NetCDF is a set of software libraries and self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.
 
-# General information #
-
-License: Custom open source license described in the COPYRIGHT file within the source code.
-
-Project url: http://www.unidata.ucar.edu/software/netcdf/
-
-Download url: http://www.unidata.ucar.edu/downloads/netcdf/index.jsp
-
-Required version: 4.0.0 or above
-
-Required target: release only
-
-Comments: 
-
-* Take care to download the correct archive (with Unix or DOS line endings according to your OS).
-* When building the netCDF-C libraries with netCDF4 support, using the 'debug' libraries may cause extraneous warnings. These warnings are related to cross-dll memory management, and appear to be harmless. You can safely ignore them by using the 'release' libraries (Unidata website).
-
 # Windows #
-
-## Prebuilt version ##
-
-The prebuilt version is by far the easy way to go and we highly recommend it. However, it is only available for MS Visual Studio 2010 (v.10).
-
-1. Go to http://www.unidata.ucar.edu/software/netcdf/docs/winbin.html
-2. Download netCDF4 32-bit or 64-bit
-3. Execute the downloaded file and install the library wherever you want
-
 
 ## From the source code ##
 
@@ -36,7 +10,7 @@ NetCDF requires the HDF5 and the zlib libraries. These have to be built first in
 
 For Windows 32-bit:
 
-1. Download zlib from http://www.zlib.net/ and extract the files.
+1. Download  and extract the files.
 1. Configure with CMake to generate the VS solution in another directory. 
     * Change all install paths to a convenient location
 1. Open the generated zlib.sln solution.
