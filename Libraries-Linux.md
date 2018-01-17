@@ -7,7 +7,7 @@
 sudo apt-get install git
 
 # Install development libraries and tools
-sudo apt-get install build-essential gnome-devel
+sudo apt-get install build-essential gnome-devel cmake
 
 # Install the libraries
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libwxgtk3.0 libwxgtk3.0-dev
@@ -21,7 +21,8 @@ sudo yum install git
 
 # Install development libraries and tools
 sudo yum groupinstall "Development Tools"
-sudo yum install epel-release
+sudo yum install cmake
+sudo yum install epel-release # CentOS only
 
 # Install the libraries
 sudo yum install netcdf-devel proj-devel gdal-devel curl-devel wxGTK3-devel openssl-devel jasper-devel
