@@ -22,6 +22,7 @@ sudo yum install git
 # Install development libraries and tools
 sudo yum groupinstall "Development Tools"
 sudo yum install cmake
+sudo yum install gcc-c++ # Fedora only
 sudo yum install epel-release # CentOS only
 
 # Install the libraries
