@@ -10,7 +10,7 @@ sudo apt-get install git build-essential gnome-devel cmake
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev
 ```
 
-## Raspbian lite (Raspberry Pi - Minimal image based on Debian Stretch) ##
+## Raspbian lite (Raspberry Pi - minimal image) ##
 
 ```
 # Install the tools
