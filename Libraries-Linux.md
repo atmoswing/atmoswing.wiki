@@ -3,30 +3,34 @@
 ## Ubuntu ##
 
 ```
-# Install version control
-sudo apt-get install git
-
-# Install development libraries and tools
-sudo apt-get install build-essential gnome-devel cmake
+# Install the tools
+sudo apt-get install git build-essential gnome-devel cmake
 
 # Install the libraries
-sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libwxgtk3.0 libwxgtk3.0-dev
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev
+```
+
+## Raspbian lite (Raspberry Pi - Minimal image based on Debian Stretch) ##
+
+```
+# Install the tools
+sudo apt-get install git build-essential cmake cmake-curses-gui
+
+# Install the libraries
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev
 ```
 
 ## CentOS, Fedora ##
 
 ```
-# Install version control
-sudo yum install git
-
-# Install development libraries and tools
+# Install the tools
 sudo yum groupinstall "Development Tools"
-sudo yum install cmake
+sudo yum install git cmake
 sudo yum install gcc-c++ # Fedora only
 sudo yum install epel-release # CentOS only
 
 # Install the libraries
-sudo yum install netcdf-devel proj-devel gdal-devel curl-devel wxGTK3-devel openssl-devel jasper-devel
+sudo yum install netcdf-devel proj-devel gdal-devel curl-devel jasper-devel openssl-devel wxGTK3-devel
 ```
 
 # Build yourself 
