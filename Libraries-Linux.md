@@ -35,10 +35,10 @@ sudo yum install netcdf-devel proj-devel gdal-devel curl-devel jasper-devel open
 
 # Build yourself 
 
-The instructions are given here for a local installation of the libraries that we compile from the source code (in the /home/<username>/.local directory). Make these libraries visible, by editing your .bashrc file:
+The instructions are given here for a local installation of the libraries that we compile from the source code (in the /path/to/libs directory). Make these libraries visible, by editing your .bashrc file:
 
 ```
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/<username>/.local
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/libs
 export LD_LIBRARY_PATH
 ```
 
@@ -48,7 +48,7 @@ Desktop version:
 ```
 mkdir gtk-build
 cd gtk-build
-../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --prefix=/home/<username>/.local 
+../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --prefix=/path/to/libs 
 make
 make install
 wx-config --version
@@ -59,7 +59,7 @@ Server version with no display:
 ```
 mkdir wxbase-build
 cd wxbase-build
-../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --disable-gui --prefix=/home/<username>/.local
+../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --disable-gui --prefix=/path/to/libs
 make
 make install
 wx-config --version
@@ -69,7 +69,7 @@ wx-config --version
 Configure and build:
 
 ```
-./configure --prefix=/home/<username>/.local
+./configure --prefix=/path/to/libs
 make
 make check
 make install
@@ -79,7 +79,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/home/<username>/.local
+./configure --prefix=/path/to/libs
 make
 make install
 ```
@@ -88,7 +88,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/home/<username>/.local
+./configure --prefix=/path/to/libs
 make
 make check
 make install
@@ -98,7 +98,7 @@ make install
 Configure and build:
 
 ```
-./configure --with-zlib=/home/<username>/.local --prefix=/home/<username>/.local --enable-hl
+./configure --with-zlib=/path/to/libs --prefix=/path/to/libs --enable-hl
 make
 make check
 make install
@@ -109,7 +109,7 @@ make check-install
 Configure and build (with the flags pointing to the directories where zlib and hdf5 are installed):
 
 ```
-CPPFLAGS=-I/home/<username>/.local/include LDFLAGS=-L/home/<username>/.local/lib ./configure --prefix=/home/<username>/.local --enable-netcdf-4
+CPPFLAGS=-I/path/to/libs/include LDFLAGS=-L/path/to/libs/lib ./configure --prefix=/path/to/libs --disable-dap
 make
 make check
 make install
@@ -119,7 +119,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/home/<username>/.local --with-curl=/home/<username>/.local
+./configure --prefix=/path/to/libs --with-curl=/path/to/libs
 make
 make install
 ```
