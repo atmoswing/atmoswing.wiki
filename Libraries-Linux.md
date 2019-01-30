@@ -7,7 +7,7 @@
 sudo apt-get install git build-essential gnome-devel cmake
 
 # Install the libraries
-sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev libeccodes-dev
 ```
 
 ## Raspbian lite (Raspberry Pi - minimal image) ##
@@ -17,7 +17,7 @@ sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-de
 sudo apt-get install git build-essential cmake cmake-curses-gui
 
 # Install the libraries
-sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
 ```
 
 ## CentOS, Fedora ##
@@ -30,7 +30,7 @@ sudo yum install gcc-c++ # Fedora only
 sudo yum install epel-release # CentOS only
 
 # Install the libraries
-sudo yum install netcdf-devel proj-devel gdal-devel curl-devel jasper-devel openssl-devel wxGTK3-devel
+sudo yum install netcdf-devel proj-devel gdal-devel curl-devel jasper-devel openssl-devel wxGTK3-devel eccodes-devel
 ```
 
 # Build yourself 
