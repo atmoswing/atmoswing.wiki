@@ -115,7 +115,18 @@ make check
 make install
 ```
 
-## GDAL
+## ecCodes
+Configure and build:
+
+```
+mkdir bld
+cd bld
+cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/libs -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DENABLE_JPG=ON -DENABLE_PYTHON=OFF -DENABLE_FORTRAN=OFF -DCMAKE_PREFIX_PATH=/path/to/libs
+make
+make install
+```
+
+## GDAL (only for desktop version)
 Configure and build:
 
 ```
