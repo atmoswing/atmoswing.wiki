@@ -7,6 +7,7 @@ AtmoSwing requires the following libraries:
 * HDF5 (for NetCDF): https://support.hdfgroup.org/HDF5/
 * NetCDF (>=4.0.0): http://www.unidata.ucar.edu/software/netcdf/
 * GDAL (>=2.0): http://www.gdal.org
+* ecCodes (>=2.10): https://confluence.ecmwf.int/display/ECC
 
 
 The instructions are provided for:
