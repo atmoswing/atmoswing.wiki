@@ -2,11 +2,11 @@
 
 The instructions are provided using PowerShell. See files in ci/appveyor for more details
 
-$TMP_DIR: temporary directory where the libraries are build
-$LIB_DIR: destination directoy to install the libraries
-$VS_VER="Visual Studio 15 2017 Win64" for example 
-$TARGET_CPU="x64"
-$WX_TARGET_CPU="X64"
+* $TMP_DIR: temporary directory where the libraries are build
+* $LIB_DIR: destination directoy to install the libraries
+* $VS_VER="Visual Studio 15 2017 Win64" for example 
+* $TARGET_CPU="x64"
+* $WX_TARGET_CPU="X64"
 
 ## wxWidgets
 Desktop version:
