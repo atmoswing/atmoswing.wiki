@@ -6,8 +6,11 @@
 # Install the tools
 sudo apt-get install git build-essential gnome-devel cmake
 
-# Install the libraries
+# Install the libraries for the desktop version
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev libeccodes-dev
+
+# Install the libraries for the server version
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
 ```
 
 ## Raspbian lite (Raspberry Pi - minimal image) ##
