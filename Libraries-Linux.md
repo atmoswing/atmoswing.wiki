@@ -4,7 +4,7 @@
 
 ```
 # Install the tools
-sudo apt-get install git build-essential gnome-devel cmake
+sudo apt-get install git build-essential gnome-devel cmake cmake-curses-gui
 
 # Install the libraries for the desktop version
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev libeccodes-dev
