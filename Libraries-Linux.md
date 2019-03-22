@@ -13,6 +13,20 @@ sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-de
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
 ```
 
+### Ubuntu < 18.04 ###
+
+The library libeccodes-dev is not available for Ubuntu versions prior to 18.04 and must be compiled as described below.
+
+### Ubuntu 18.04 ###
+
+The library libjasper-dev is not directly available for Ubuntu 18.04. It can be installed with:
+
+```
+sudo add-apt-repository “deb http://security.ubuntu.com/ubuntu xenial-security main”
+sudo apt update
+sudo apt install libjasper1 libjasper-dev
+```
+
 ## Raspbian lite (Raspberry Pi - minimal image) ##
 
 ```
