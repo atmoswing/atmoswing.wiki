@@ -12,13 +12,52 @@ or from the Fedora repositories :
 sudo yum install cmake
 ```
 
-## Windows ##
+## Windows (example with Visual Studio) ##
 
-> TODO: Write description
->
-> TODO: Update image
->
-> http://www.cmake.org/cmake/help/runningcmake.html
+You can use CMake with the GUI or from the command line interface.
+
+### CMake - interactive mode ###
+
+You'll need to specify:
+
+* the targets to be built (Downscaler, Forecaster, Optimizer, or Viewer)
+* the build type (CMAKE_BUILD_TYPE): Release
+* the paths to the libraries (you might need to toggle into advanced mode)
+
+### CMake - single command ###
+
+You can also call cmake with the required options, for example (providing you installed the libraries under C:\projects\libs):
+
+For the desktop version:
+
+```
+cmake -G "Visual Studio 15 2017 Win64" -DBUILD_FORECASTER=ON -DBUILD_OPTIMIZER=ON -DBUILD_DOWNSCALER=ON -DBUILD_VIEWER=ON -DCREATE_INSTALLER=ON -DUSE_GUI=ON -DGDAL_ROOT="C:\projects\libs" -DCMAKE_PREFIX_PATH="C:\projects\libs" -DwxWidgets_CONFIGURATION=mswu
+```
+
+For the server version:
+
+```
+cmake -G "Visual Studio 15 2017 Win64" -DBUILD_FORECASTER=ON -DBUILD_OPTIMIZER=ON -DBUILD_DOWNSCALER=ON -DBUILD_VIEWER=OFF -DCREATE_INSTALLER=ON -DUSE_GUI=OFF -DCMAKE_PREFIX_PATH="C:\projects\libs" -DwxWidgets_CONFIGURATION=baseu
+```
+
+### Build ###
+
+You can build from the command line:
+
+```
+cmake --build . --config release
+```
+
+or by opening the generated Visual Studio solution (AtmoSwing.sln).
+
+### Test ###
+
+Start the tests with:
+
+```
+tests/atmoswing-tests
+```
+
 
 ## Linux ##
 
