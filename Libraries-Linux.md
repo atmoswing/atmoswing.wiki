@@ -126,7 +126,7 @@ make check-install
 Configure and build (with the flags pointing to the directories where zlib and hdf5 are installed):
 
 ```
-CPPFLAGS=-I/path/to/libs/include LDFLAGS=-L$HOME/libs/lib ./configure --prefix=$HOME/libs --disable-dap
+CPPFLAGS=-I$HOME/libs/include LDFLAGS=-L$HOME/libs/lib ./configure --prefix=$HOME/libs --disable-dap
 make
 make check
 make install
