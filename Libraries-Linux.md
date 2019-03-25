@@ -52,10 +52,10 @@ sudo yum install netcdf-devel proj-devel gdal-devel curl-devel jasper-devel open
 
 # Build yourself 
 
-The instructions are given here for a local installation of the libraries that we compile from the source code (in the /path/to/libs directory). Make these libraries visible, by editing your .bashrc file:
+The instructions are given here for a local installation (for example in a directory of the user's home: $HOME/libs) of the libraries that we compile from the source code. It is easier if all the libraries are installed in the same directory. You can optionally make these libraries visible, by editing your .bashrc file:
 
 ```
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/libs
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/libs
 export LD_LIBRARY_PATH
 ```
 
@@ -65,7 +65,7 @@ Desktop version:
 ```
 mkdir gtk-build
 cd gtk-build
-../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --prefix=/path/to/libs 
+../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --prefix=$HOME/libs 
 make
 make install
 wx-config --version
@@ -76,7 +76,7 @@ Server version with no display:
 ```
 mkdir wxbase-build
 cd wxbase-build
-../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --disable-gui --prefix=/path/to/libs
+../configure --enable-unicode --disable-monolithic --disable-shared --disable-debug --disable-gui --prefix=$HOME/libs
 make
 make install
 wx-config --version
@@ -86,7 +86,7 @@ wx-config --version
 Configure and build:
 
 ```
-./configure --prefix=/path/to/libs
+./configure --prefix=$HOME/libs
 make
 make check
 make install
@@ -96,7 +96,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/path/to/libs
+./configure --prefix=$HOME/libs
 make
 make install
 ```
@@ -105,7 +105,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/path/to/libs
+./configure --prefix=$HOME/libs
 make
 make check
 make install
@@ -115,7 +115,7 @@ make install
 Configure and build:
 
 ```
-./configure --with-zlib=/path/to/libs --prefix=/path/to/libs --enable-hl
+./configure --with-zlib=$HOME/libs --prefix=$HOME/libs --enable-hl
 make
 make check
 make install
@@ -126,7 +126,7 @@ make check-install
 Configure and build (with the flags pointing to the directories where zlib and hdf5 are installed):
 
 ```
-CPPFLAGS=-I/path/to/libs/include LDFLAGS=-L/path/to/libs/lib ./configure --prefix=/path/to/libs --disable-dap
+CPPFLAGS=-I/path/to/libs/include LDFLAGS=-L$HOME/libs/lib ./configure --prefix=$HOME/libs --disable-dap
 make
 make check
 make install
@@ -138,7 +138,7 @@ Configure and build:
 ```
 mkdir bld
 cd bld
-cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/libs -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DENABLE_JPG=ON -DENABLE_PYTHON=OFF -DENABLE_FORTRAN=OFF -DCMAKE_PREFIX_PATH=/path/to/libs
+cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/libs -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DENABLE_JPG=ON -DENABLE_PYTHON=OFF -DENABLE_FORTRAN=OFF -DCMAKE_PREFIX_PATH=$HOME/libs
 make
 make install
 ```
@@ -147,7 +147,7 @@ make install
 Configure and build:
 
 ```
-./configure --prefix=/path/to/libs --with-curl=/path/to/libs
+./configure --prefix=$HOME/libs --with-curl=$HOME/libs
 make
 make install
 ```
