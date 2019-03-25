@@ -4,9 +4,6 @@ This wiki does not provide guidance on AtmoSwing usage, but contains information
 
 1. [Get the required **libraries**](Libraries)
 2. [**Configure / build** with CMake](Build)
-3. [**Compile**](Compile)
-4. [**Test**](Test)
-5. [**Install**](Install)
 
 Any question ? Please, contact horton.pascal@gmail.com.
 
