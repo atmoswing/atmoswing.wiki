@@ -12,7 +12,7 @@ or from the Fedora repositories :
 sudo yum install cmake
 ```
 
-## Running CMake for Windows ##
+## Windows ##
 
 > TODO: Write description
 >
@@ -20,7 +20,7 @@ sudo yum install cmake
 >
 > http://www.cmake.org/cmake/help/runningcmake.html
 
-## Running CMake for Linux ##
+## Linux ##
 
 In a terminal, go to the base directory of AtmoSwing. 
 
@@ -56,8 +56,13 @@ cmake CMakeLists.txt -DBUILD_OPTIMIZER=1 -DBUILD_FORECASTER=1 -DBUILD_DOWNSCALER
 
 ### Build ###
 
-* for standard makefiles, run ```make``` (eventually with the option -j to specify the number of threads to use in parallel).
-* for Code::Blocks projects, open the project in the Code::Blocks IDE and compile from the GUI.
+Run ```make``` (eventually with the option -j to specify the number of threads to use in parallel):
+
+```
+make -j4
+```
+
+If you chose with CMake to generate a Code::Blocks project, open the project in the Code::Blocks IDE and compile from the GUI.
 
 ### Test ###
 
