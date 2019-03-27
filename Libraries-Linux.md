@@ -132,6 +132,17 @@ make check
 make install
 ```
 
+## Jasper
+Configure and build:
+
+```
+mkdir bld
+cd bld
+cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/libs -DCMAKE_BUILD_TYPE=Release
+make
+make install
+```
+
 ## ecCodes
 Configure and build:
 
