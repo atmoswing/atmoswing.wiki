@@ -138,7 +138,7 @@ Configure and build:
 ```
 mkdir bld
 cd bld
-cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/libs -DCMAKE_BUILD_TYPE=Release
+cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/libs -DCMAKE_BUILD_TYPE=Release -DJAS_ENABLE_SHARED=OFF -DJAS_ENABLE_LIBJPEG=ON -DJAS_ENABLE_PROGRAMS=OFF
 make
 make install
 ```
