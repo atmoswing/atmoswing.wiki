@@ -17,7 +17,7 @@ sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-de
 
 ### Ubuntu < 18.04 ###
 
-The library libeccodes-dev is not available for Ubuntu versions prior to 18.04 and must be compiled as described below.
+The library libeccodes-dev is not available for Ubuntu versions prior to 18.04 and must be [compiled as described below](#eccodes).
 
 ### Ubuntu 18.04 ###
 
