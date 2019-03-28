@@ -1,3 +1,5 @@
+You can [install the libraries from the repos](#install-from-the-repos) if you're allowed to do so. If not, you will need to [build them yourself](#build-yourself). Please check what is already installed on the computer before building everything yourself.
+
 # Install from the repos
 
 ## Ubuntu ##
