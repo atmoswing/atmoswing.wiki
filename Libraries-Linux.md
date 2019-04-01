@@ -24,7 +24,7 @@ The library libeccodes-dev is not available for Ubuntu versions prior to 18.04 a
 The library libjasper-dev is not directly available for Ubuntu 18.04. It can be installed with:
 
 ```
-sudo add-apt-repository “deb http://security.ubuntu.com/ubuntu xenial-security main”
+sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main"
 sudo apt update
 sudo apt install libjasper1 libjasper-dev
 ```
