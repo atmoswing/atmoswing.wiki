@@ -12,7 +12,7 @@ sudo apt-get install git build-essential gnome-devel cmake cmake-curses-gui
 sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxgtk3.0 libwxgtk3.0-dev libeccodes-dev
 
 # Install the libraries for the server version
-sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
+sudo apt-get install libnetcdf-dev libproj-dev libcurl3 libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
 ```
 
 ### Ubuntu < 18.04 ###
