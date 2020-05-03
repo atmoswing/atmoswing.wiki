@@ -33,10 +33,18 @@ sudo apt install libjasper1 libjasper-dev
 
 ```
 # Install the tools
-sudo apt-get install git build-essential cmake cmake-curses-gui
+sudo apt-get install git build-essential
 
 # Install the libraries
-sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libcurl3 libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev
+sudo apt-get install libnetcdf-dev libproj-dev libgdal-dev libjasper-dev libssl-dev libwxbase3.0 libwxbase3.0-dev libeccodes-dev libcurl4
+
+# Install recent version of CMake
+wget https://github.com/Kitware/CMake/releases/download/v3.17.2/cmake-3.17.2.tar.gz
+tar -xzf cmake-3.17.2.tar.gz
+cd cmake-3.17.2
+./bootstrap
+make
+sudo make install
 ```
 
 ## CentOS, Fedora ##
