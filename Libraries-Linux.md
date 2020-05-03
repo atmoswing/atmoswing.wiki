@@ -29,7 +29,7 @@ sudo apt update
 sudo apt install libjasper1 libjasper-dev
 ```
 
-## Raspbian lite (Raspberry Pi - minimal image) ##
+## Raspbian (Raspberry Pi) ##
 
 ```
 # Install the tools
