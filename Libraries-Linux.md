@@ -45,6 +45,8 @@ cd cmake-3.17.2
 ./bootstrap
 make
 sudo make install
+cd ..
+rm -rf cmake-3.17.2*
 ```
 
 ## CentOS, Fedora ##
