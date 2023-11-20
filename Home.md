@@ -1,10 +1,5 @@
 # Welcome to the AtmoSwing repository !
 
-This wiki does not provide guidance on AtmoSwing usage, but contains information for developers. You can find here instructions to compile the required libraries and the source code of AtmoSwing. In order to get Atmoswing compiled, follow these steps:
-
-1. [Get the required **libraries**](Libraries)
-2. [**Configure / build** with CMake](Build)
-
 Any question ? Please, contact horton.pascal@gmail.com.
 
 Thanks for helping.
